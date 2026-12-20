@@ -1,0 +1,7 @@
+# app-ads.txt for Randonautics
+# Serve at the root of the developer website listed on Google Play, e.g. https://<your-domain>/app-ads.txt
+
+google.com, pub-9717397493346627, DIRECT, f08c47fec0942fa0
+
+# myTarget / VK Ads mediation: if VK Ads gives you an app-ads.txt line in its
+# dashboard, paste it below this comment.
